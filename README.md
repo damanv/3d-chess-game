@@ -55,7 +55,7 @@ Recording mode sets up the shot but does not save a video, so use your own scree
 
 ## Build it yourself with Claude
 
-This game was made with 6 prompts. Download [3d-chess-prompts.pdf](3d-chess-prompts.pdf) and paste them into Claude one at a time, in order, in the same chat. Claude writes new code each time, so your game will look a little different.
+This game was made with 6 prompts. Get them from the [project page on dvtechedu.com](https://dvtechedu.com/projects/3d-chess-game-97euua): click **Download prompts**, then paste them into Claude one at a time, in order, in the same chat. Claude writes new code each time, so your game will look a little different.
 
 ## Credits
 
